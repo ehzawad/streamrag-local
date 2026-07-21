@@ -1,0 +1,25 @@
+streamrag-local
+Copyright 2026 ehzawad
+
+This project is a fully-local variant of StreamRAG:
+  https://github.com/ehzawad/streamRAG  (upstream, same author)
+The MIT license above covers the source code in this repository.
+
+Third-party components (fetched or run locally; NOT redistributed here):
+  - Qwen3.5-9B                    Apache-2.0        (Alibaba / Qwen)
+  - bge-large-en-v1.5             MIT               (BAAI)
+  - llama.cpp                     MIT               (ggml-org)
+  - PydanticAI, FastAPI, Qdrant, etc. — see pyproject.toml
+
+Evaluation data (NOT vendored in this repository):
+  - CRAG — Comprehensive RAG Benchmark (Meta), CC BY-NC 4.0 (NON-COMMERCIAL).
+    arXiv:2406.04744 · https://github.com/facebookresearch/CRAG
+    No CRAG questions, answers, or web pages are included in this repo. The CRAG
+    Task-1 evaluation code and the derived result summary in comparison/ are
+    provided for NON-COMMERCIAL RESEARCH use, consistent with CRAG's license.
+    Obtain the CRAG dataset separately, under its own CC BY-NC 4.0 terms, to
+    reproduce the evaluation. This is a CRAG-style local auto-eval, not an
+    official CRAG/KDD leaderboard score.
+
+Model weights and the CRAG corpus are not distributed as part of this repository.
+No affiliation with or endorsement by the upstream authors is implied.
